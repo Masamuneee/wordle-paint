@@ -1,12 +1,5 @@
 {
  "days": {
-  "2026-12-19": {
-   "days_since_launch": 2009,
-   "editor": "Tracy Bennett",
-   "id": 540,
-   "print_date": "2026-12-19",
-   "solution": "stuck"
-  },
   "2026-12-20": {
    "days_since_launch": 2010,
    "editor": "Tracy Bennett",
@@ -62,7 +55,14 @@
    "id": 1531,
    "print_date": "2026-12-27",
    "solution": "guilt"
+  },
+  "2026-12-28": {
+   "days_since_launch": 2018,
+   "editor": "Tracy Bennett",
+   "id": 636,
+   "print_date": "2026-12-28",
+   "solution": "sleet"
   }
  },
- "generated_at": "2026-12-26T05:38:19Z"
+ "generated_at": "2026-12-27T05:28:38Z"
 }
